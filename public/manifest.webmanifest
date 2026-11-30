@@ -1,0 +1,17 @@
+{
+  "name": "Docfinder — AI Document Vault",
+  "short_name": "Docfinder",
+  "description": "Private, cross-platform AI document finder with local OCR, semantic search, and expiry alerts.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#3b5bdb",
+  "icons": [
+    {
+      "src": "./icons/docfinder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
